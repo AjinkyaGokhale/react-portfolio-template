@@ -1,8 +1,14 @@
 # react-portfolio-template
 
-A modern, responsive developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion.
+A free, open-source developer portfolio template built with **React**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Customize everything from a single file — no config hell.
 
-**[Live Demo](https://AjinkyaGokhale.github.io/react-portfolio-template)**
+**[Live Demo](https://AjinkyaGokhale.github.io/react-portfolio-template)** · **[Use this template](https://github.com/AjinkyaGokhale/react-portfolio-template/generate)**
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white&style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white&style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white&style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 ## Preview
 
@@ -36,8 +42,8 @@ npm --version
 ### 2. Clone the repo
 
 ```bash
-git clone <your-repo-url>
-cd portfolio
+git clone https://github.com/AjinkyaGokhale/react-portfolio-template.git
+cd react-portfolio-template
 ```
 
 ### 3. Install dependencies
