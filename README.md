@@ -1,6 +1,8 @@
-# Portfolio
+# react-portfolio-template
 
 A modern, responsive developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion.
+
+**[Live Demo](https://AjinkyaGokhale.github.io/react-portfolio-template)**
 
 ## Preview
 
